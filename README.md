@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 
 hi there<br>I'm A computer scientist.<br>Focusing on UI/UX design most<br>Already done with web and app development with high project<br>
 
 
